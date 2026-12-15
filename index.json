@@ -10,6 +10,46 @@
   },
   "plugins": [
     {
+      "name": "dsh-davinci-qing",
+      "title": {
+        "en": "DaVinci Resolve Bridge",
+        "zh": "DaVinci Resolve 调色剪辑桥接"
+      },
+      "description": {
+        "en": "Connects DeepSeek Harness to DaVinci Resolve Studio with 62 qing_* tools for media bin archiving, timeline editing, node-based color grading, Fusion compositing and render delivery.",
+        "zh": "连接 DeepSeek Harness 与 DaVinci Resolve Studio，提供 62 个 qing_* 工具，覆盖素材归档、时间线剪辑、节点调色、Fusion 合成与交付渲染。"
+      },
+      "author": "MokoKing666",
+      "homepage": "https://github.com/MokoKing666/dsh-davinci-qing#readme",
+      "repository": {
+        "url": "https://github.com/MokoKing666/dsh-davinci-qing"
+      },
+      "metadata": {
+        "keywords": [
+          "davinci-resolve",
+          "color-grading",
+          "video-editing",
+          "fusion",
+          "mcp",
+          "automation"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.6",
+          "publishTimestamp": 1764418534,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MokoKing666/dsh-davinci-qing",
+            "commit": "ed398fed854be8e70881616693b9d11d45160938"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-session-team",
       "title": {
         "en": "Project teams",
